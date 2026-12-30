@@ -6,7 +6,7 @@ title: Harbour Master Info TV – Privacy Policy
 
 **Harbour Master Info TV** (Apple TV) and **Harbour Master Remote** (iPhone)
 Developed by MAXMARINE, 236 Impasse des Cassiers, 06550 La Roquette-sur-Siagne, France
-Last updated: 14 December 2026
+Last updated: 30 December 2026
 
 ## Summary
 
@@ -35,7 +35,7 @@ Each service handles these requests under its own privacy policy.
 
 ## Subscription and payments
 
-The yearly subscription is sold and managed by **Apple** through the App Store. We never receive your payment details. You can manage or cancel the subscription in your iPhone's Settings › Apple Account › Subscriptions.
+The yearly subscription is sold and managed by **Apple** through the App Store. We never receive your payment details. From version 2.0 the subscription belongs to the Apple TV app and the iPhone app is free. You can manage or cancel it on the Apple TV in Settings › Users and Accounts › your name › Subscriptions, or on an iPhone with the same Apple Account in Settings › your name › Subscriptions. The Apple TV tells the paired iPhone app only until which date it is unlocked, together with the harbour settings.
 
 ## Children
 
@@ -47,7 +47,7 @@ Because we do not hold personal data about you, there is nothing for us to acces
 
 ## Contact
 
-MAXMARINE – info@maximer.info
+MAXMARINE – info@maximer.net
 236 Impasse des Cassiers, 06550 La Roquette-sur-Siagne, France
 
 [Support page](support.html)
